@@ -1,6 +1,6 @@
 # GRM-HSI: spectrum-first encryption of hyperspectral images with the 4D Gauss ring map
 
-Code for the paper *"Encrypted Hyperspectral Images Still Reveal the Land Cover: Attacks on Chaotic Ciphers and a Spectrum-First Cipher Based on a Four-Dimensional Gauss Ring Map"* (Furqan Ahmad).
+Code for the paper *"Land-Cover Leakage in Chaotic Hyperspectral Image Encryption and a Spectrum-First Cipher Based on a 4D Gauss Ring Map"* (Furqan Ahmad).
 
 The repository contains
 - `grm.py`: the 4D Gauss ring map (4D-GRM), its orbits, Lyapunov exponents and keystream;

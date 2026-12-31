@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Decryption after errors in the encrypted cube.}\label{tab:loss}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Scene & 1 bit flipped: wrong values (mean) & max & 0.1\% lost: wrong (\%) & 1\% lost: wrong (\%) & Block lost: wrong (\%) \\
+\midrule
+IndianPines & 9.0 & 9 & 0.90 & 8.59 & 20.09 \\
+PaviaU & 9.0 & 9 & 0.89 & 8.59 & 2.04 \\
+Salinas & 9.0 & 9 & 0.89 & 8.63 & 3.80 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize One bit: 30 trials, one random bit of one value flipped. Lost values are set to zero. The block is $64\times64$ pixels in all bands. The block covers 19.5\% of Indian Pines, 2.0\% of Pavia University and 3.7\% of Salinas.}
+\end{table}

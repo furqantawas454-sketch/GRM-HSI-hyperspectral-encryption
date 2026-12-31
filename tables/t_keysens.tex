@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Key and nonce sensitivity on Indian Pines.}\label{tab:keysens}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Test & Trials & Changed values, mean (\%) & min (\%) & UACI (\%) \\
+\midrule
+One key bit changed, encryption & 32 & 99.99848 & 99.99815 & 33.3394 \\
+One key bit changed, decryption & 32 & 99.99847 & 99.99817 & 46.1760 \\
+One nonce bit changed, encryption & 16 & 99.99849 & 99.99826 & 33.3315 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Encryption: the two encrypted cubes are compared. Decryption: the cube decrypted with the changed key is compared with the plain cube.}
+\end{table}

@@ -1,0 +1,21 @@
+{
+ "npcr_IndianPines": 99.99924613555292,
+ "uaci_IndianPines": 33.33461688943901,
+ "npcrmin_IndianPines": 99.99835909631392,
+ "npcr_PaviaU": 99.99935189259534,
+ "uaci_PaviaU": 33.334438644104885,
+ "npcrmin_PaviaU": 99.99844585295521,
+ "npcr_Salinas": 99.99930179355007,
+ "uaci_Salinas": 33.33503931812391,
+ "npcrmin_Salinas": 99.99846460761724,
+ "npcr_PaviaC": 99.99896611189011,
+ "uaci_PaviaC": 33.33307196509328,
+ "npcrmin_PaviaC": 99.99857752809663,
+ "npcr_mean": 99.9992705113193,
+ "uaci_mean": 33.33457901004283,
+ "npcr_ideal": 99.99847412109375,
+ "uaci_ideal": 33.333841959635414,
+ "key_npcr": 99.99848394768134,
+ "key_dec": 99.9984690844233,
+ "nonce_npcr": 99.99848840665874
+}

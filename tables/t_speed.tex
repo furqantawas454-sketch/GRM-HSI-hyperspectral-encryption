@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Encryption time for Pavia Centre (160 MB).}\label{tab:speed}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Cipher & Encryption (s) & MB/s & Decryption (s) \\
+\midrule
+GRM-HSI, 1 thread & 3.45 & 46 & 3.25 \\
+GRM-HSI, 4 threads & 1.96 & 82 & 1.78 \\
+AES-256-CTR (OpenSSL, 1 thread) & 0.05 & 3227 & 0.05 \\
+ChaCha20 (OpenSSL, 1 thread) & 0.06 & 2875 & 0.06 \\
+Villase\~nor et al. (rebuilt, NumPy, 8 bit) & 0.09 & 906 & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize 4-core virtual machine, Python 3 with Numba; best of three runs. The AES and ChaCha20 rows use the OpenSSL code behind the Python \texttt{cryptography} package with hardware AES instructions. The Villase\~nor row includes building its masks.}
+\end{table}

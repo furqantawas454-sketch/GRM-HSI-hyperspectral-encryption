@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Fixed points of the 4D-GRM found by Newton's method.}\label{tab:fixed}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Setting & $(k_1,k_2,k_3,k_4)$ & $a$ & $c$ & Found & min $\rho(J)$ & min $|\mu|$ & Stable \\
+\midrule
+default & (20, 30, 40, 50) & 5 & 3 & 19724 & 29.75 & 5.02e-06 & 0 \\
+small gains & (2, 3, 4, 5) & 2 & 1.2 & 48 & 3.82 & 1.16e-02 & 0 \\
+weakest key corner & (10, 10, 10, 10) & 1 & 1.5 & 409 & 6.11 & 1.69e-03 & 0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize $\rho(J)$ is the largest eigenvalue modulus of the Jacobian at a fixed point and $\mu$ the smallest one. Starts: 20,000 (default) or 6,000 random points.}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Chosen-plaintext attack: share of plain values recovered without the key.}\label{tab:cpa}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llrrr}
+\toprule
+Scene & Cipher & Chosen cubes & Recovered (\%) & Time (s) \\
+\midrule
+IndianPines & Villase\~nor et al. \cite{villasenor2019} & 2 & 100.00 & 0.20 \\
+IndianPines & GRM-HSI, nonce reused & 2 & 0.0016 & -- \\
+PaviaU & Villase\~nor et al. \cite{villasenor2019} & 2 & 100.00 & 0.99 \\
+Salinas & Villase\~nor et al. \cite{villasenor2019} & 2 & 100.00 & 1.03 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Villase\~nor et al.: the all-zero cube, then one cube chosen after seeing its output (Section~\ref{sec:attacks}). GRM-HSI: the zero cube is encrypted under the same key and nonce, and both subtraction and XOR are tried. Chance level is $2^{-16}=0.0015\%$.}
+\end{table}

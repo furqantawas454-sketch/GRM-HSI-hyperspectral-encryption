@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Entropy and chi-square tests of the encrypted cubes.}\label{tab:entropy}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llrrrrr}
+\toprule
+Scene & Size & $H$ plain & $H$ encrypted & $H$ random & $\chi^2$ pass, 16 bit (\%) & $\chi^2$ pass, high byte (\%) \\
+\midrule
+IndianPines & 145$\times$145$\times$200 & 11.7910 & 15.9887 & 15.9888 & 93.5 & 95.5 \\
+PaviaU & 610$\times$340$\times$103 & 11.6527 & 15.9978 & 15.9978 & 97.1 & 98.1 \\
+Salinas & 512$\times$217$\times$204 & 11.5948 & 15.9979 & 15.9979 & 94.1 & 93.6 \\
+PaviaC & 1096$\times$715$\times$102 & 11.4884 & 15.9994 & 15.9994 & 93.1 & 93.1 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize $H$ is the 16-bit Shannon entropy of the whole cube (ideal 16). ``Random'' is a cube of uniform random 16-bit numbers of the same size, so it shows the value that the sample size allows. Chi-square is applied to every band at the 5\% level.}
+\end{table}

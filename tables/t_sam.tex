@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Spectral angle and spectral information divergence between plain and encrypted spectra.}\label{tab:sam}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Scene & SAM at (100,100) ($^\circ$) & SAM mean ($^\circ$) & SAM min ($^\circ$) & SID at (100,100) & SID mean \\
+\midrule
+IndianPines & 42.41 & 41.83 & 33.67 & 0.860 & 0.848 \\
+PaviaU & 28.66 & 38.87 & 22.86 & 0.403 & 0.806 \\
+Salinas & 44.79 & 48.24 & 36.36 & 1.277 & 1.455 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize SAM is the angle between the two spectra of a pixel \cite{kruse1993}; SID is the symmetric divergence of the two spectra read as probability distributions \cite{chang2000sid}. Decrypted spectra give 0 for both.}
+\end{table}

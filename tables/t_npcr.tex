@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{NPCR and UACI after one changed bit of the plain cube.}\label{tab:npcr}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+Scene & Trials & NPCR mean (\%) & NPCR min (\%) & NPCR critical (\%) & UACI mean (\%) & UACI 95\% range (\%) \\
+\midrule
+IndianPines & 30 & 99.99925 & 99.99836 & 99.99816 & 33.3346 & 33.3113--33.3564 \\
+PaviaU & 20 & 99.99935 & 99.99845 & 99.99834 & 33.3344 & 33.3238--33.3438 \\
+Salinas & 20 & 99.99930 & 99.99846 & 99.99834 & 33.3350 & 33.3241--33.3435 \\
+PaviaC & 5 & 99.99897 & 99.99858 & 99.99840 & 33.3331 & 33.3287--33.3390 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize One random bit of one random value is flipped in each trial; key and nonce stay the same. Ideal values for 16-bit data: NPCR 99.99847\%, UACI 33.33384\%. Critical values follow Wu et al. \cite{wu2011npcr} with $F=65535$ at $\alpha=0.05$.}
+\end{table}

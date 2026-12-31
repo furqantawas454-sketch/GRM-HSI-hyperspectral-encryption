@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Random-forest accuracy from the bands left plain by selective encryption.}\label{tab:selective}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Bands encrypted (rule) & Indian Pines & Pavia University & Salinas \\
+\midrule
+50\% (variance) & 0.687 & 0.870 & 0.897 \\
+80\% (variance) & 0.627 & 0.824 & 0.893 \\
+90\% (variance) & 0.522 & 0.775 & 0.879 \\
+95\% (variance) & 0.455 & 0.574 & 0.853 \\
+90\% (entropy) & 0.513 & 0.620 & 0.861 \\
+90\% (random) & 0.741 & 0.857 & 0.898 \\
+90\% (block) & 0.565 & 0.762 & 0.854 \\
+Plain cube & 0.759 & 0.895 & 0.914 \\
+Chance level & 0.240 & 0.435 & 0.208 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Rules: variance and entropy encrypt the bands with the largest values; random encrypts randomly chosen bands; block encrypts one contiguous run of bands.}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Complexity of the 4D-GRM and of other chaotic maps, computed with the same code.}\label{tab:complexity}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Map & SampEn & PE & 0--1 test $K$ \\
+\midrule
+Logistic ($r=4$) & 0.643 & 0.6803 & 0.9983 \\
+Sine ($r=1$) & 0.636 & 0.6663 & 0.9981 \\
+H\'enon & 0.457 & 0.6116 & 0.9980 \\
+2D-CSCM \cite{bai2025hsi} & 1.969 & 0.9967 & 0.9982 \\
+4D-GRM, $u_1$ (this work) & 2.178 & 0.9948 & 0.9980 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize 3,000 points per series after 500 (1,000 for the 4D-GRM) warm-up steps. SampEn with $m=2$, $r=0.2\sigma$; PE of order 5, normalised; $K$ is the median over 100 values of the test frequency.}
+\end{table}

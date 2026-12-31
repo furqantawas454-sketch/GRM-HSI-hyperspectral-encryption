@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Correlation of neighbouring values in the plain and encrypted cubes.}\label{tab:corr}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llrrrr}
+\toprule
+Scene & Cube & Horizontal & Vertical & Diagonal & Spectral \\
+\midrule
+IndianPines & plain & 0.7709 & 0.7198 & 0.6935 & 0.8751 \\
+ & encrypted & 0.0008 & $-$0.0014 & 0.0064 & $-$0.0023 \\
+PaviaU & plain & 0.8687 & 0.8676 & 0.7960 & 0.9910 \\
+ & encrypted & $-$0.0003 & $-$0.0005 & $-$0.0001 & 0.0004 \\
+Salinas & plain & 0.8322 & 0.8584 & 0.8230 & 0.9537 \\
+ & encrypted & $-$0.0006 & $-$0.0000 & 0.0005 & 0.0008 \\
+PaviaC & plain & 0.8783 & 0.8807 & 0.8207 & 0.9893 \\
+ & encrypted & $-$0.0002 & $-$0.0002 & 0.0005 & 0.0002 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Spatial values are means over 10 bands spread over the spectrum; ``spectral'' is the correlation between neighbouring bands at the same pixel.}
+\end{table}

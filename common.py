@@ -79,7 +79,9 @@ def write_table(name, caption, label, header, rows, align=None, note=None):
     open(os.path.join(HERE, "tables", name+".tex"), "w").write("\n".join(s+["\\end{table}"])+"\n")
 
 def fmt(x, n=4):
-    t = f"{x:.{n}f}"; return "$-$"+t[1:] if t[0] == "-" else t
+    t = f"{x:.{n}f}"
+    if float(t) == 0: t = t.lstrip("-")
+    return "$-$"+t[1:] if t[0] == "-" else t
 
 # default parameters of the 4D-GRM map: k1..k4, a, c and the start point
 K0 = np.array([20., 30., 40., 50.]); A0 = 5.0; CC0 = 3.0; U0 = np.array([.1, .2, .3, .4])

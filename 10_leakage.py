@@ -39,7 +39,7 @@ for nm in ("IndianPines", "PaviaU", "Salinas"):
     Co = encrypt(P, KEY, NONCE).reshape(-1, B); r["ours"] = (rf(Co, y, tr, te), cnn(Co, y, tr, te), km(Co, y)); r["ours_diff"] = (rf(bdiff(Co), y, tr, te), np.nan, km(bdiff(Co), y))
     res[nm] = r; print(nm, {k: (np.round(v, 3) if not isinstance(v, float) else round(v, 3)) for k, v in r.items()})
 json.dump({k: {kk: (list(map(float, vv)) if not isinstance(vv, float) else vv) for kk, vv in v.items()} for k, v in res.items()}, open("nums/10_leakage_all.json", "w"), indent=1)
-def f3(v): return "--" if (isinstance(v, float) and np.isnan(v)) else f"{v:.3f}"
+def f3(v): return "--" if (isinstance(v, float) and np.isnan(v)) else f"{v:.3f}".replace("-0.000", "0.000")
 rows = []
 for key, lab in (("plain", "Plain cube (reference)"), ("sel_variance_0.9", "Selective, 90\\% of bands encrypted (variance rule)"), ("sel_random_0.9", "Selective, 90\\% encrypted (random bands)"),
                  ("shared_raw", "One key matrix for all bands, raw values"), ("shared_diff", "One key matrix for all bands, band differences"), ("villasenor", "Villase\\~nor et al. \\cite{villasenor2019} (8 bit)"),
